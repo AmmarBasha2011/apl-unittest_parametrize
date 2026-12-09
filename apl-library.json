@@ -1,20 +1,20 @@
 {
-  "name": "unittest_parametrize",
-  "package": "unittest-parametrize",
-  "version": "1.0.0",
-  "title": "مكتبة unittest_parametrize — مكتبة unittest_parametrize للغة APL للغة APL",
-  "description": "مكتبة unittest_parametrize للغة APL. كلمات عربية للغة APL تلف حزمة unittest_parametrize.",
-  "entry": "unittest_parametrize_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unittest-parametrize"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unittest_parametrize"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unittest_parametrize"
+ "name": "unittest_parametrize",
+ "package": "unittest-parametrize",
+ "version": "1.0.0",
+ "title": "مكتبة unittest_parametrize للغة APL",
+ "description": "مكتبة unittest_parametrize للغة APL. كلمات عربية للغة APL تلف حزمة unittest_parametrize.",
+ "entry": "unittest_parametrize_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unittest-parametrize"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unittest_parametrize"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unittest_parametrize"
 }
